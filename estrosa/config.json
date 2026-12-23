@@ -1,0 +1,20 @@
+{
+  "_leggimi": "Dati dell'agenzia. Dopo ogni modifica: node build.mjs",
+  "name": "Estrosa",
+  "domain": "https://www.estrosa.travel",
+  "email": "hello@estrosa.travel",
+  "phone": "",
+  "whatsapp": "",
+  "company": "",
+  "address": "",
+  "licence": "",
+  "insurance": "",
+  "privacyUrl": "",
+  "formEndpoint": "",
+  "pricesConfirmed": false,
+  "live": false,
+  "googleTagId": "",
+  "adsConversion": "",
+  "searchConsoleToken": "",
+  "social": []
+}
