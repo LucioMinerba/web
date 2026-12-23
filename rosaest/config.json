@@ -1,0 +1,20 @@
+{
+  "_leggimi": "Dati dell'agenzia. Dopo ogni modifica: node build.mjs",
+  "name": "Rosaest",
+  "domain": "https://www.rosaest.com",
+  "email": "hello@rosaest.com",
+  "phone": "",
+  "whatsapp": "",
+  "company": "",
+  "address": "",
+  "licence": "",
+  "insurance": "",
+  "privacyUrl": "",
+  "formEndpoint": "",
+  "pricesConfirmed": false,
+  "live": false,
+  "googleTagId": "",
+  "adsConversion": "",
+  "searchConsoleToken": "",
+  "social": []
+}
