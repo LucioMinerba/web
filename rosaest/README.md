@@ -32,6 +32,18 @@ cd site && python3 -m http.server 8000     # poi apri http://localhost:8000/it/
 
 3. `node build.mjs`. La pagina dei crediti fotografici viene creata da sola.
 
+Foto consigliate su Wikimedia Commons, con licenza che permette l'uso commerciale citando l'autore. Ricontrolla la pagina di ogni file prima di usarla.
+
+| Viaggio | Foto | Autore, licenza |
+|---|---|---|
+| `classic` | [Monastero di Rila](https://commons.wikimedia.org/wiki/File:Rila_Monastery_(%D0%A0%D0%B8%D0%BB%D1%81%D0%BA%D0%B8_%D0%BC%D0%B0%D0%BD%D0%B0%D1%81%D1%82%D0%B8%D1%80)_-_by_Pudelek.JPG) | Pudelek (Marcin Szala), CC BY-SA 3.0 |
+| `rose` | [Campi di rose a Rozino](https://commons.wikimedia.org/wiki/File:RosaDamascena_RozinoVillage.jpg) | Plamen Agov, CC BY-SA 3.0 |
+| `rila` | [Sette Laghi](https://commons.wikimedia.org/wiki/File:Seven_Rila_Lakes.jpg) | Tsvetomira Zaharieva, CC BY-SA 4.0 |
+| `sea` | [Nessebar](https://commons.wikimedia.org/wiki/File:Church_of_Christ_Pantocrator_Nesebar.jpg) | Chrumps, CC BY-SA 4.0 |
+| `romania` | [Brașov](https://commons.wikimedia.org/wiki/File:View_over_the_old_town_of_Bra%C8%99ov_with_the_Council_House_and_the_Black_Church_(2025).jpg) | Paul Colin Hennig firstdorsal.eu, CC BY-SA 4.0 |
+| `balkans` | [San Giovanni a Kaneo](https://commons.wikimedia.org/wiki/File:Church_of_St._John_at_Kaneo_6.jpg) | kallerna, CC BY-SA 4.0 |
+| `capitals` | [Tallinn](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_the_Old_Town_of_Tallin._Estonia,_Northern_Europe.jpg) | Mstyslav Chernov, CC BY-SA 3.0 |
+
 ## Prima del lancio
 
 - [ ] Registrare il dominio e aggiornare `domain` ed `email` in `config.json`
